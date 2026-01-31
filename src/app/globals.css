@@ -2,7 +2,11 @@
 
 :root {
   --background: #ffffff;
-  --foreground: #171717;
+   --foreground: #171717;
+
+  /* Custom colors */
+  --maroon: #800000;
+  --golden-yellow: #FFD700;
 }
 
 @theme inline {
@@ -22,5 +26,5 @@
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: 'Roboto', sans-serif; /* Changed to Roboto or a similar sans-serif font */
 }
